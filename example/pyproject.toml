@@ -33,6 +33,7 @@ ban-relative-imports = "all"
 "**/__init__.py" = ["TID252"]
 
 [tool.pyrefly]
+python-version = "3.12"
 project-includes = ["src", "tests"]
 search-path = ["src", "tests"]
 

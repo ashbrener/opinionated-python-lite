@@ -3,7 +3,7 @@
 Do the next unticked item. Delete finished steps once the next one starts; git keeps them.
 
 - [x] The four skills, the example and `check.py`
-- [ ] Try the pack on one small, real project and fix what gets in the way
+- [x] Try the pack on one small, real project and fix what gets in the way
 - [ ] Try it on a second project of a different kind
 
 ## Needs the owner's yes before any work

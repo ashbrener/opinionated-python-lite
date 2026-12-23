@@ -64,6 +64,7 @@ ban-relative-imports = "all"
 "**/__init__.py" = ["TID252"]
 
 [tool.pyrefly]
+python-version = "3.12"
 project-includes = ["src", "tests"]
 search-path = ["src", "tests"]
 
@@ -72,8 +73,10 @@ testpaths = ["tests"]
 addopts = ["-ra", "--strict-markers", "--strict-config"]
 ```
 
-`ruff` takes the Python version from `requires-python`, so it is written once. For a script, name the file in place of
-`"src"` in `project-includes` and use `"."` in `search-path`.
+- Keep `python-version` equal to the lowest version in `requires-python`. `ruff` reads that by itself; `pyrefly` assumes
+  the Python it runs on, and misses code that breaks on an older one.
+- For a script, name the file in place of `"src"` in `project-includes`, and put `"."` in place of `"src"` in
+  `search-path`.
 
 ## 4. Add a dependency only when it earns its place
 
