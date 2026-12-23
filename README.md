@@ -25,8 +25,8 @@ settle those choices once, so any project you open looks like the last one.
 
 ```mermaid
 flowchart LR
-    setup["py-setup<br/>once per project"] --> style["py-style<br/>every change"]
-    style --> test["py-test<br/>every change"]
+    setup["py-setup<br/>once per project"] --> pystyle["py-style<br/>every change"]
+    pystyle --> test["py-test<br/>every change"]
     setup --> cli["py-cli<br/>if it is a command"]
     cli --> test
     test --> gate{{"ruff, pyrefly, pytest"}}
