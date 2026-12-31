@@ -13,6 +13,7 @@ settle those choices once, so any project you open looks like the last one.
 - [The example](#the-example)
 - [Where it fits](#where-it-fits)
 - [Working on it](#working-on-it)
+- [Licence](#licence)
 
 ## The skills
 
@@ -162,3 +163,7 @@ skills/<name>/SKILL.md   # one skill each
 example/                 # the worked example
 check.py                 # proves the two agree
 ```
+
+## Licence
+
+[MIT](LICENSE): use it, change it and share it freely, and keep the copyright line.

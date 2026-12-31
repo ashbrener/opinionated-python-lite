@@ -8,6 +8,5 @@ Do the next unticked item. Delete finished steps once the next one starts; git k
 
 ## Needs the owner's yes before any work
 
-- A licence. Until then, all rights reserved.
 - Having the Django pack drop its own copies of the shared rules and point here.
 - `opinionated-python-service`: a pack for long-running programs, built on this one.
