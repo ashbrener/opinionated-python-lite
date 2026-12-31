@@ -94,7 +94,8 @@ uv run ruff format . && uv run ruff check . && uv run pyrefly check && uv run py
 
 The skills hold the full list. These shape a project the most:
 
-- **One concern per module, named after it.** Split on a second concern, not on length.
+- **One concern per module, named after it.** Split on a second concern, not on length. Many modules go in
+  folders by subject.
 - **Pass things in.** A function takes the folder, client or clock it needs, so a test can hand it another.
 - **One exception class for problems the user can fix**, caught once at the edge. Anything else is a bug and crashes.
 - **Tests use real files and real commands.** Only the network, and things that cost money or send messages, are faked.
